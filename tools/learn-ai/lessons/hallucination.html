@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Hallucination: when guessing sounds sure | Learn AI from zero | CloneWorthy</title>
+<meta name="description" content="See how an app invents a confident answer when the prompt gives it no facts at all.">
+<link rel="canonical" href="https://gauravratnawat.com/cloneworthy/tools/learn-ai/lessons/hallucination.html">
+<link rel="icon" href="../../../icon.png">
+<link rel="stylesheet" href="../../tools.css">
+<link rel="stylesheet" href="../learn.css">
+<link rel="stylesheet" href="./lesson.css">
+</head>
+<body>
+<div class="top">
+<header class="bar"><a href="../../../">CloneWorthy</a><nav aria-label="Site"><a href="../../../">Home</a><a href="../../">Tools</a><a href="../" aria-current="page">Learn AI</a><a href="../../../videos/">Episodes</a></nav></header>
+<div class="pitch"><p class="lesson-number">Lesson 10 of 12</p><h1>Hallucination: when guessing sounds sure</h1>
+<p>An answer can sound sure and still have no facts behind it.</p></div>
+<img class="host" src="../../hosts/dev-wait.webp" width="440" height="591" alt="">
+</div>
+<main data-lesson="hallucination">
+<section aria-labelledby="steps-heading">
+<h2 id="steps-heading">Step by step</h2>
+<ol class="lesson-steps">
+<li><strong>A prompt with no facts.</strong> Ask this with no facts given: "What colour is the mayor cat?" Nothing in the prompt says what colour any cat is.</li>
+<li><strong>The app can still guess.</strong> A chat app can generate a plausible answer when the prompt gives it no reliable facts.</li>
+<li><strong>It invents ginger.</strong> The biggest dot in the picture is ginger, and ginger was invented. No fact in the prompt picked that colour. Making up an answer like this is called a hallucination.</li>
+<li><strong>A sure voice is not evidence.</strong> The answer can sound completely sure, with no facts behind it at all. Confidence in the voice is not proof.</li>
+<li><strong>Give facts first.</strong> Try it yourself: move the facts given slider up and watch the invented share shrink. <a href="./rag.html">The next lesson</a> shows handing over your own documents so answers come from pages.</li>
+<li><strong>Check the exact claim.</strong> Ask for the source, open it, and find the line about the cat. The example note says “The mayor’s cat is grey.” That supports grey. If the source is missing or you cannot find support, treat the claim as unverified.</li>
+</ol>
+</section>
+<section aria-labelledby="try-heading">
+<h2 id="try-heading">Try it yourself</h2>
+<div class="try-box">
+<p id="caption"></p>
+<canvas id="viz" width="800" height="520" tabindex="0" role="img" aria-label="Hallucination: when guessing sounds sure. Drag or use arrow keys to rotate. Plus and minus keys zoom."></canvas>
+<div id="sliders"></div>
+<ul id="facts"></ul>
+<button id="done-toggle" type="button" class="plain" aria-pressed="false">Mark this lesson done</button>
+<noscript><p class="hint">Turn JavaScript on to drag the 3D picture and move the slider.</p></noscript>
+</div>
+</section>
+<section aria-labelledby="words-heading">
+<h2 id="words-heading">Words to know</h2>
+<dl class="wordlist">
+<dt>hallucination</dt><dd>a confident answer with no facts behind it, invented to fill a gap</dd>
+<dt>invent</dt><dd>to make up an answer that no fact supports</dd>
+<dt>source</dt><dd>the page or place an answer came from, where you can check it</dd>
+</dl>
+</section>
+<section aria-labelledby="myth-heading">
+<h2 id="myth-heading">Watch out</h2>
+<div class="myth"><p>If it sounds sure, it must be true. It need not be. A sure voice is not evidence.</p></div>
+</section>
+<p class="remember">Ask for the source, open it, and check the exact claim.</p>
+<p class="episode-row"><a href="../../../videos/#ep10">Watch episode 10</a></p>
+<nav class="lesson-pager" aria-label="Lessons">
+<a href="./transformer.html">Previous lesson: Transformer: many layers stacked</a>
+<a href="./rag.html">Next lesson: Documents first: chat with your own files</a>
+</nav>
+</main>
+<footer><p><a href="../">Learn AI home</a>. <a href="../#glossary">Glossary</a>. <a href="../../../videos/">Watch episodes</a>.</p></footer>
+<script type="module" src="./lesson.mjs"></script>
+</body>
+</html>

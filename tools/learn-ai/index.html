@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Learn AI from zero, in 3D | CloneWorthy</title>
+<meta name="description" content="Twelve short lessons that show AI in 3D pictures you can drag and stretch. Start from zero, no maths wall.">
+<meta property="og:title" content="Learn AI from zero, in 3D | CloneWorthy">
+<meta property="og:description" content="Twelve short lessons that show AI in 3D pictures you can drag and stretch. Start from zero, no maths wall.">
+<meta property="og:image" content="https://gauravratnawat.com/cloneworthy/share.png">
+<meta property="og:url" content="https://gauravratnawat.com/cloneworthy/tools/learn-ai/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://gauravratnawat.com/cloneworthy/tools/learn-ai/">
+<link rel="icon" href="../../icon.png">
+<link rel="stylesheet" href="../tools.css">
+<link rel="stylesheet" href="learn.css">
+</head>
+<body>
+<div class="top">
+<header class="bar"><a href="../../">CloneWorthy</a><nav aria-label="Site"><a href="../../">Home</a><a href="../">Tools</a><a href="./" aria-current="page">Learn AI</a><a href="#contents">Lessons</a><a href="#glossary">Glossary</a><a href="#quiz">Quiz</a><a href="../../videos/">Episodes</a></nav></header>
+<div class="pitch"><h1>AI from zero. No maths wall.</h1>
+<p>Twelve short lessons with moving 3D pictures. Drag the pictures, move the sliders, and learn the words AI apps use every day.</p>
+<p class="pitch-hint">Watch the animated versions first, then drag the pictures yourself. <a href="../../videos/">Watch episodes</a></p></div>
+<img class="host" src="../hosts/dev-good.webp" width="440" height="591" alt="">
+</div>
+<main id="app">
+<noscript><h2>AI from zero in twelve lessons</h2><p>This page draws its lessons with JavaScript. Turn JavaScript on to drag the 3D pictures and move the sliders.</p></noscript>
+</main>
+<section class="hub-section" aria-labelledby="how-heading">
+<h2 id="how-heading">How learning works here</h2>
+<ol class="steps">
+<li><strong>Watch or read the big idea.</strong> Start with the big line at the top of the lesson, or watch the episode first if one is ready.</li>
+<li><strong>Drag the picture.</strong> Turn it around so the groups and labels make sense from more than one side.</li>
+<li><strong>Move the slider.</strong> Change one thing at a time and watch what changes in the picture.</li>
+<li><strong>Say the remember line out loud.</strong> If you can say it in your own words, the lesson has landed.</li>
+</ol>
+</section>
+<section class="hub-section" id="contents" aria-labelledby="contents-heading">
+<h2 id="contents-heading">All twelve lessons</h2>
+<p class="hub-lead">Contents with direct links. Open any lesson on its own, or jump back here any time.</p>
+<ol class="roadmap">
+<li><a href="lessons/examples.html">1. A machine that learns from examples</a> <a href="./?lesson=examples">player</a> <span class="ep-tag">episode ready</span></li>
+<li><a href="lessons/embeddings.html">2. Words become numbers</a> <a href="./?lesson=embeddings">player</a> <span class="ep-tag">episode ready</span></li>
+<li><a href="lessons/layers.html">3. A brain made of layers</a> <a href="./?lesson=layers">player</a> <span class="ep-tag">episode ready</span></li>
+<li><a href="lessons/training.html">4. Training means getting less wrong</a> <a href="./?lesson=training">player</a> <span class="ep-tag">episode ready</span></li>
+<li><a href="lessons/tokens.html">5. AI reads in chunks called tokens</a> <a href="./?lesson=tokens">player</a> <span class="ep-tag">episode ready</span></li>
+<li><a href="lessons/prediction.html">6. It guesses the next token</a> <a href="./?lesson=prediction">player</a> <span class="ep-tag">episode ready</span></li>
+<li><a href="lessons/bias.html">7. When examples tell lies</a> <a href="./?lesson=bias">player</a> <span class="ep-tag">episode ready</span></li>
+<li><a href="lessons/attention.html">8. Attention: looking back at the sentence</a> <a href="./?lesson=attention">player</a> <span class="ep-tag">episode ready</span></li>
+<li><a href="lessons/transformer.html">9. Transformer: many layers stacked</a> <a href="./?lesson=transformer">player</a> <span class="ep-tag">episode ready</span></li>
+<li><a href="lessons/hallucination.html">10. Hallucination: when guessing sounds sure</a> <a href="./?lesson=hallucination">player</a> <span class="ep-tag">episode ready</span></li>
+<li><a href="lessons/rag.html">11. Documents first: chat with your own files</a> <a href="./?lesson=rag">player</a> <span class="ep-tag">episode ready</span></li>
+<li><a href="lessons/agents.html">12. Agents: AI that uses tools step by step</a> <a href="./?lesson=agents">player</a> <span class="ep-tag">episode ready</span></li>
+</ol>
+</section>
+<section class="hub-section glossary" id="glossary" aria-labelledby="glossary-heading">
+<h2 id="glossary-heading">Words to know</h2>
+<p class="hub-lead">Every lesson uses words first in plain English. This page collects them.</p>
+<dl class="words-list">
+<dt>pattern</dt><dd>a repeat shape in the data, like colour and ear shape in cat photos</dd>
+<dt>example</dt><dd>one photo plus its label, such as this photo is a cat</dd>
+<dt>model</dt><dd>the trained system that makes guesses from patterns</dd>
+<dt>embedding</dt><dd>the set of numbers that stands for one word</dd>
+<dt>space</dt><dd>the map where every word sits at its numbers</dd>
+<dt>similar</dt><dd>used in similar ways in text, so placed close together</dd>
+<dt>layer</dt><dd>one row of dots at the same stage of the work</dd>
+<dt>node</dt><dd>one dot that receives numbers and passes a signal on</dd>
+<dt>signal</dt><dd>the number a node sends to the next layer</dd>
+<dt>training</dt><dd>rounds of practice where the app fixes its guesses</dd>
+<dt>learning rate</dt><dd>how big each downhill step is</dd>
+<dt>loss</dt><dd>a score for how wrong a guess is. Lower is better</dd>
+<dt>token</dt><dd>one chunk of text, word, part word, or punctuation</dd>
+<dt>chunk</dt><dd>the bite sized piece the app reads at one time</dd>
+<dt>vocabulary</dt><dd>the full list of tokens the app knows</dd>
+<dt>probability</dt><dd>how likely a choice is, from 0 to 100 percent</dd>
+<dt>temperature</dt><dd>a knob that flattens or sharpens those chances</dd>
+<dt>next token</dt><dd>the chunk the app guesses after the text so far</dd>
+<dt>bias</dt><dd>a slant in the examples that pushes guesses one wrong way</dd>
+<dt>wrong answer</dt><dd>a label that says the wrong thing, such as calling a dog a cat</dd>
+<dt>balanced</dt><dd>all kinds present fairly, not only one kind</dd>
+<dt>attention</dt><dd>links from a token back to earlier tokens</dd>
+<dt>link</dt><dd>a connection showing one token matters to another</dd>
+<dt>transformer</dt><dd>many layers stacked, each passing a better signal on</dd>
+<dt>stack</dt><dd>layers piled in order, one after another</dd>
+<dt>hallucination</dt><dd>an invented answer that sounds sure but has no facts behind it</dd>
+<dt>invent</dt><dd>make up an answer with nothing solid behind it</dd>
+<dt>document</dt><dd>your own file text, handed to the app at chat time</dd>
+<dt>source</dt><dd>where an answer came from, such as a page you gave it</dd>
+<dt>closest pages</dt><dd>your pages most related to the question</dd>
+<dt>retrieval</dt><dd>finding the closest pages before answering</dd>
+<dt>agent</dt><dd>a system that thinks, uses a tool, sees the result, and thinks again</dd>
+<dt>tool</dt><dd>an action the agent can use, such as searching or reading a file</dd>
+<dt>loop</dt><dd>the same steps repeated: think, use tool, see result</dd>
+</dl>
+</section>
+<section class="hub-section quiz" id="quiz" aria-labelledby="quiz-heading">
+<h2 id="quiz-heading">Quick check</h2>
+<p class="hub-lead">Twelve questions, one per lesson. No marks lost, try again.</p>
+<div id="quiz-box"></div>
+<noscript><p>Quiz needs JavaScript. Lesson pages still work without it.</p></noscript>
+</section>
+<section class="hub-section eps-section" aria-labelledby="watch-heading">
+<h2 id="watch-heading">Watch it move</h2>
+<p class="hub-lead">Short animated episodes for every lesson. Watch one, then open the lesson and drag the picture yourself.</p>
+<div class="eps-grid">
+<article class="ep-card">
+<a href="../../videos/#ep1"><img src="../../videos/posters/ep01.jpg" width="270" height="480" alt="Episode 1 poster. Cat and dog example dots in two groups."></a>
+<h3><a href="../../videos/#ep1">Episode 1: Learn from examples. 55 sec.</a></h3>
+<p>Many cat and dog photos form two groups. No rules are written by hand.</p>
+<p><a href="./?lesson=examples">Open lesson</a></p>
+</article>
+<article class="ep-card">
+<a href="../../videos/#ep2"><img src="../../videos/posters/ep02.jpg" width="270" height="480" alt="Episode 2 poster. Words placed close to similar words."></a>
+<h3><a href="../../videos/#ep2">Episode 2: Words become numbers. 47 sec.</a></h3>
+<p>Words turn into numbers. Words used in similar ways sit close together.</p>
+<p><a href="./?lesson=embeddings">Open lesson</a></p>
+</article>
+<article class="ep-card">
+<a href="../../videos/#ep3"><img src="../../videos/posters/ep03.jpg" width="270" height="480" alt="Episode 3 poster. A ball rolling downhill into a bowl."></a>
+<h3><a href="../../videos/#ep3">Episode 3: Training gets less wrong. 44 sec.</a></h3>
+<p>A ball rolls downhill step by step. Each step wastes less of the mistake.</p>
+<p><a href="./?lesson=training">Open lesson</a></p>
+</article>
+<article class="ep-card">
+<a href="../../videos/#ep4"><img src="../../videos/posters/ep04.jpg" width="270" height="480" alt="Episode 4 poster. Columns of layer dots lighting in turn."></a>
+<h3><a href="../../videos/#ep4">Episode 4: Layers pass the signal on. 38 sec.</a></h3>
+<p>Signal lights travel column by column. Strong signals reach the guess.</p>
+<p><a href="./?lesson=layers">Open lesson</a></p>
+</article>
+<article class="ep-card">
+<a href="../../videos/#ep5"><img src="../../videos/posters/ep05.jpg" width="270" height="480" alt="Episode 5 poster. Sentence tokens in a line."></a>
+<h3><a href="../../videos/#ep5">Episode 5: AI reads in tokens. 45 sec.</a></h3>
+<p>A sentence gets cut into chunks. Not every token is a whole word.</p>
+<p><a href="./?lesson=tokens">Open lesson</a></p>
+</article>
+<article class="ep-card">
+<a href="../../videos/#ep6"><img src="../../videos/posters/ep06.jpg" width="270" height="480" alt="Episode 6 poster. Token choices sized by chance percentage."></a>
+<h3><a href="../../videos/#ep6">Episode 6: It guesses the next token. 39 sec.</a></h3>
+<p>Every choice gets scored first. Temperature flattens the chances.</p>
+<p><a href="./?lesson=prediction">Open lesson</a></p>
+</article>
+<article class="ep-card">
+<a href="../../videos/#ep7"><img src="../../videos/posters/ep07.jpg" width="270" height="480" alt="Episode 7 poster. Cat photos marked as dogs, with red crosses."></a>
+<h3><a href="../../videos/#ep7">Episode 7: Why AI repeats our mistakes. 38 sec.</a></h3>
+<p>Wrong answers in the examples tilt every later guess.</p>
+<p><a href="./?lesson=bias">Open lesson</a></p>
+</article>
+<article class="ep-card">
+<a href="../../videos/#ep8"><img src="../../videos/posters/ep08.jpg" width="270" height="480" alt="Episode 8 poster. A sentence on tiles with the word it in gold."></a>
+<h3><a href="../../videos/#ep8">Episode 8: Who was tired? 42 sec.</a></h3>
+<p>Each word looks back at earlier words to find its meaning.</p>
+<p><a href="./?lesson=attention">Open lesson</a></p>
+</article>
+<article class="ep-card">
+<a href="../../videos/#ep9"><img src="../../videos/posters/ep09.jpg" width="270" height="480" alt="Episode 9 poster. A tall stack of layers behind the word ChatGPT."></a>
+<h3><a href="../../videos/#ep9">Episode 9: What the T in ChatGPT means. 37 sec.</a></h3>
+<p>One simple step, stacked many times, once for every piece.</p>
+<p><a href="./?lesson=transformer">Open lesson</a></p>
+</article>
+<article class="ep-card">
+<a href="../../videos/#ep10"><img src="../../videos/posters/ep10.jpg" width="270" height="480" alt="Episode 10 poster. A grey cat and a wrong answer that says ginger."></a>
+<h3><a href="../../videos/#ep10">Episode 10: So sure, and so wrong. 49 sec.</a></h3>
+<p>A made up answer can sound just as calm as a true one.</p>
+<p><a href="./?lesson=hallucination">Open lesson</a></p>
+</article>
+<article class="ep-card">
+<a href="../../videos/#ep11"><img src="../../videos/posters/ep11.jpg" width="270" height="480" alt="Episode 11 poster. A holiday policy page and a question about it."></a>
+<h3><a href="../../videos/#ep11">Episode 11: How AI answers from your own files. 43 sec.</a></h3>
+<p>Find the right page first, then answer from it.</p>
+<p><a href="./?lesson=rag">Open lesson</a></p>
+</article>
+<article class="ep-card">
+<a href="../../videos/#ep12"><img src="../../videos/posters/ep12.jpg" width="270" height="480" alt="Episode 12 poster. A chat answer next to an agent's list of steps."></a>
+<h3><a href="../../videos/#ep12">Episode 12: Chat talks. An agent acts. 39 sec.</a></h3>
+<p>Think, act, check and repeat, with your yes at the end.</p>
+<p><a href="./?lesson=agents">Open lesson</a></p>
+</article>
+</div>
+</section>
+<footer><p>CloneWorthy tests trending GitHub repos on video. These lessons show the ideas behind the tools, in pictures you can move yourself.</p></footer>
+<script type="module" src="app.mjs"></script>
+<script type="module" src="quiz.mjs"></script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+/* One lesson page only. Base look comes from ../../tools.css and ../learn.css. */
+.pitch>p.lesson-number{display:inline-block;border:3px solid var(--ink);border-radius:999px;background:#fff;color:var(--ink);font-weight:900;font-size:15px;padding:4px 14px;margin:0 0 18px}
+.lesson-steps{margin:18px 0 0;padding-left:24px;max-width:68ch}
+.lesson-steps li{max-width:62ch}
+.lesson-steps li+li{margin-top:14px}
+.lesson-steps strong{display:block;font-weight:900}
+.try-box{background:var(--ink);border:3px solid var(--ink);border-radius:12px;color:#fff;padding:clamp(16px,3vw,28px);margin-top:18px}
+.try-box>canvas{display:block;width:100%;height:auto;aspect-ratio:800/520;cursor:grab;touch-action:none;border-radius:8px}
+.try-box>canvas:active{cursor:grabbing}
+.try-box #caption{color:var(--mist);font-size:15px;margin:0 0 14px;max-width:68ch}
+.try-box .hint{color:var(--mist)}
+.try-box .slider-row label{color:#fff}
+.try-box .slider-row output{color:#fff}
+.try-box .slider-row .slider-help{color:var(--mist)}
+.try-box .slider-row input[type="range"]{accent-color:var(--green)}
+.try-box #facts{margin:18px 0 0;padding-left:22px;max-width:68ch;color:#fff}
+.try-box #facts li+li{margin-top:6px}
+.try-box button.plain{color:#fff;border-color:#fff;margin-top:18px}
+.try-box button.plain:hover{background:rgba(255,255,255,.12)}
+.try-box button[aria-pressed="true"]{background:var(--green);color:var(--ink);border-color:var(--green)}
+.try-box button[aria-pressed="true"]:hover{background:var(--green)}
+.wordlist{display:grid;grid-template-columns:170px minmax(0,1fr);gap:10px 28px;margin:16px 0 0;max-width:760px}
+.wordlist dt{font-weight:900}
+.wordlist dd{margin:0}
+.myth{background:var(--fog);border-top:3px solid var(--ink);padding:18px 20px;margin-top:16px;max-width:760px}
+.myth p{max-width:62ch}
+.remember{font-size:clamp(22px,3vw,32px);font-weight:900;line-height:1.25;max-width:30ch;margin-top:30px;text-wrap:balance}
+.episode-row{margin-top:18px;font-weight:900}
+.episode-row.muted{color:var(--soft);font-weight:500}
+.lesson-pager{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between;max-width:760px;margin-top:28px;font-weight:900}
+.lesson-pager a{text-decoration-thickness:2px}
+@media (max-width:760px){
+.wordlist{grid-template-columns:1fr;gap:2px}
+.wordlist dd{margin-bottom:8px}
+}
+@media (prefers-reduced-motion:reduce){
+.try-box>canvas{cursor:auto}
+}

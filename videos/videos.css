@@ -1,0 +1,17 @@
+/* Episodes page. Loaded after ../tools/tools.css, so its colours and type vars are available here. */
+.ep{display:grid;grid-template-columns:minmax(0,360px) minmax(0,1fr);gap:clamp(24px,4vw,48px);border-top:3px solid var(--ink);padding:36px 0 40px}
+.ep:first-child{padding-top:8px}
+.ep-player{max-width:360px;width:100%}
+.ep video{display:block;width:100%;height:auto;background:var(--ink);border-radius:10px}
+.ep-text{align-self:start}
+.ep-meta{color:var(--soft);margin-top:10px;font-weight:700}
+.ep-text h3{font-size:17px;margin-top:22px}
+.ep-text ul{margin:10px 0 0;padding-left:1.3em;max-width:62ch}
+.ep-text li{margin-top:6px}
+.ep-links{display:flex;flex-wrap:wrap;gap:12px 22px;margin-top:26px;font-weight:800}
+.ep-links a{text-decoration-thickness:2px}
+@media (max-width:760px){
+.ep{grid-template-columns:minmax(0,1fr)}
+.ep-player{max-width:340px;margin:0 auto;min-width:0}
+.ep video{max-width:100%}
+}

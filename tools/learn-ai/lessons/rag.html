@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Documents first: chat with your own files | Learn AI from zero | CloneWorthy</title>
+<meta name="description" content="See how giving the app your own pages first lets it answer from those pages and name them.">
+<link rel="canonical" href="https://gauravratnawat.com/cloneworthy/tools/learn-ai/lessons/rag.html">
+<link rel="icon" href="../../../icon.png">
+<link rel="stylesheet" href="../../tools.css">
+<link rel="stylesheet" href="../learn.css">
+<link rel="stylesheet" href="./lesson.css">
+</head>
+<body>
+<div class="top">
+<header class="bar"><a href="../../../">CloneWorthy</a><nav aria-label="Site"><a href="../../../">Home</a><a href="../../">Tools</a><a href="../" aria-current="page">Learn AI</a><a href="../../../videos/">Episodes</a></nav></header>
+<div class="pitch"><p class="lesson-number">Lesson 11 of 12</p><h1>Documents first: chat with your own files</h1>
+<p>Hand over your documents first, and the answer comes from those pages.</p></div>
+<img class="host" src="../../hosts/ada-wait.webp" width="440" height="591" alt="">
+</div>
+<main data-lesson="rag">
+<section aria-labelledby="steps-heading">
+<h2 id="steps-heading">Step by step</h2>
+<ol class="lesson-steps">
+<li><strong>Hand over your documents.</strong> Copy the text of your own files into the chat at ask time. The app gets your pages now, in this chat.</li>
+<li><strong>Find the closest pages first.</strong> Before answering, the app searches your pages and pulls out the closest ones. Finding pages first has a name: retrieval. Retrieval plus answer is called RAG.</li>
+<li><strong>Answer from those pages.</strong> The prompt goes in together with the found pages. The answer is built from what those pages say.</li>
+<li><strong>The source can be shown.</strong> Ask where the answer came from. The pages used can be named, so you can open them and check.</li>
+<li><strong>More documents can clutter.</strong> Try it yourself: move the documents slider from few to many. Extra unrelated documents can clutter the search, and the closest pages still matter most.</li>
+<li><strong>Not memorised at training.</strong> Your documents were not memorised during training. They arrive now, for this one question.</li>
+</ol>
+</section>
+<section aria-labelledby="try-heading">
+<h2 id="try-heading">Try it yourself</h2>
+<div class="try-box">
+<p id="caption"></p>
+<canvas id="viz" width="800" height="520" tabindex="0" role="img" aria-label="Documents first: chat with your own files. Drag or use arrow keys to rotate. Plus and minus keys zoom."></canvas>
+<div id="sliders"></div>
+<ul id="facts"></ul>
+<button id="done-toggle" type="button" class="plain" aria-pressed="false">Mark this lesson done</button>
+<noscript><p class="hint">Turn JavaScript on to drag the 3D picture and move the slider.</p></noscript>
+</div>
+</section>
+<section aria-labelledby="words-heading">
+<h2 id="words-heading">Words to know</h2>
+<dl class="wordlist">
+<dt>document</dt><dd>a page of your own text, such as a file you hand to the app</dd>
+<dt>source</dt><dd>the page an answer came from, shown so you can check it</dd>
+<dt>closest pages</dt><dd>the pages among your documents that match the question best</dd>
+</dl>
+</section>
+<section aria-labelledby="myth-heading">
+<h2 id="myth-heading">Watch out</h2>
+<div class="myth"><p>The app memorised your documents during training. It did not. Your documents are handed over at chat time, for this question.</p></div>
+</section>
+<p class="remember">Give the pages first, then ask your question.</p>
+<p class="episode-row"><a href="../../../videos/#ep11">Watch episode 11</a></p>
+<nav class="lesson-pager" aria-label="Lessons">
+<a href="./hallucination.html">Previous lesson: Hallucination: when guessing sounds sure</a>
+<a href="./agents.html">Next lesson: Agents: AI that uses tools step by step</a>
+</nav>
+</main>
+<footer><p><a href="../">Learn AI home</a>. <a href="../#glossary">Glossary</a>. <a href="../../../videos/">Watch episodes</a>.</p></footer>
+<script type="module" src="./lesson.mjs"></script>
+</body>
+</html>

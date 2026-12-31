@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>A brain made of layers | Learn AI from zero | CloneWorthy</title>
+<meta name="description" content="See how dots in layers pass a signal on until the last layer makes a guess.">
+<link rel="canonical" href="https://gauravratnawat.com/cloneworthy/tools/learn-ai/lessons/layers.html">
+<link rel="icon" href="../../../icon.png">
+<link rel="stylesheet" href="../../tools.css">
+<link rel="stylesheet" href="../learn.css">
+<link rel="stylesheet" href="./lesson.css">
+</head>
+<body>
+<div class="top">
+<header class="bar"><a href="../../../">CloneWorthy</a><nav aria-label="Site"><a href="../../../">Home</a><a href="../../">Tools</a><a href="../" aria-current="page">Learn AI</a><a href="../../../videos/">Episodes</a></nav></header>
+<div class="pitch"><p class="lesson-number">Lesson 3 of 12</p><h1>A brain made of layers</h1>
+<p>Many simple dots in layers pass a signal on, and the last layer guesses.</p></div>
+<img class="host" src="../../hosts/pip-wait.webp" width="440" height="591" alt="">
+</div>
+<main data-lesson="layers">
+<section aria-labelledby="steps-heading">
+<h2 id="steps-heading">Step by step</h2>
+<ol class="lesson-steps">
+<li><strong>One dot, one tiny job.</strong> Each dot receives numbers and passes a signal on.</li>
+<li><strong>Columns are layers.</strong> Dots stand in columns. Each column builds on the last one.</li>
+<li><strong>The signal lights in order.</strong> The first layer lights, then the next. A weak signal fades before the end. A strong signal reaches the guess.</li>
+<li><strong>The last layer guesses.</strong> Cat or dog dots sit at the end and make the final guess.</li>
+<li><strong>Trained layers together are a model.</strong> After learning from examples, all the layers together are the model that makes the guess.</li>
+<li><strong>Not a human brain.</strong> The dots pass numbers on and add them up. They do not think like a brain.</li>
+</ol>
+</section>
+<section aria-labelledby="try-heading">
+<h2 id="try-heading">Try it yourself</h2>
+<div class="try-box">
+<p id="caption"></p>
+<canvas id="viz" width="800" height="520" tabindex="0" role="img" aria-label="A brain made of layers. Drag or use arrow keys to rotate. Plus and minus keys zoom."></canvas>
+<div id="sliders"></div>
+<ul id="facts"></ul>
+<button id="done-toggle" type="button" class="plain" aria-pressed="false">Mark this lesson done</button>
+<noscript><p class="hint">Turn JavaScript on to drag the 3D picture and move the slider.</p></noscript>
+</div>
+</section>
+<section aria-labelledby="words-heading">
+<h2 id="words-heading">Words to know</h2>
+<dl class="wordlist">
+<dt>layer</dt><dd>one row of dots at the same stage of the work</dd>
+<dt>node</dt><dd>one dot that receives numbers and passes a signal on</dd>
+<dt>signal</dt><dd>the number a node sends to the next layer</dd>
+<dt>model</dt><dd>all the trained layers together, the system that makes the guess</dd>
+</dl>
+</section>
+<section aria-labelledby="myth-heading">
+<h2 id="myth-heading">Watch out</h2>
+<div class="myth"><p>The dots think like a human brain. They do not. They only pass numbers on and add them up.</p></div>
+</section>
+<p class="remember">Each layer passes a better signal to the next layer.</p>
+<p class="episode-row"><a href="../../../videos/#ep4">Watch episode 4</a></p>
+<nav class="lesson-pager" aria-label="Lessons">
+<a href="./embeddings.html">Previous lesson: Words become numbers</a>
+<a href="./training.html">Next lesson: Training means getting less wrong</a>
+</nav>
+</main>
+<footer><p><a href="../">Learn AI home</a>. <a href="../#glossary">Glossary</a>. <a href="../../../videos/">Watch episodes</a>.</p></footer>
+<script type="module" src="./lesson.mjs"></script>
+</body>
+</html>

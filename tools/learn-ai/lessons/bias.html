@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>When examples tell lies | Learn AI from zero | CloneWorthy</title>
+<meta name="description" content="See how wrong answers hiding in the examples pull the learned pattern one wrong way.">
+<link rel="canonical" href="https://gauravratnawat.com/cloneworthy/tools/learn-ai/lessons/bias.html">
+<link rel="icon" href="../../../icon.png">
+<link rel="stylesheet" href="../../tools.css">
+<link rel="stylesheet" href="../learn.css">
+<link rel="stylesheet" href="./lesson.css">
+</head>
+<body>
+<div class="top">
+<header class="bar"><a href="../../../">CloneWorthy</a><nav aria-label="Site"><a href="../../../">Home</a><a href="../../">Tools</a><a href="../" aria-current="page">Learn AI</a><a href="../../../videos/">Episodes</a></nav></header>
+<div class="pitch"><p class="lesson-number">Lesson 7 of 12</p><h1>When examples tell lies</h1>
+<p>Wrong answers in the examples push every guess one wrong way.</p></div>
+<img class="host" src="../../hosts/ada-wait.webp" width="440" height="591" alt="">
+</div>
+<main data-lesson="bias">
+<section aria-labelledby="steps-heading">
+<h2 id="steps-heading">Step by step</h2>
+<ol class="lesson-steps">
+<li><strong>Examples carry answers.</strong> In <a href="./examples.html">lesson 1</a>, one photo plus its answer was called an example, and the answer was its label, such as cat or dog.</li>
+<li><strong>Wrong answers hide inside.</strong> Some photos in the set carry the wrong answer quietly. A cat photo can sit there labelled dog, and nothing in the picture looks wrong.</li>
+<li><strong>The app trusts the pattern anyway.</strong> The learner reads what repeats, so it cannot tell wrong answers from right ones by looking at the pattern alone.</li>
+<li><strong>A wrong share bends the lesson.</strong> More wrong answers pull the pattern one wrong way. This slant has a name: bias. Try it yourself: move the wrong answers slider from 0 to 50 and watch the wall slide sideways.</li>
+<li><strong>The fix is better examples.</strong> Clean answers help most. Use balanced photos, with both kinds present fairly, and check every label before training starts.</li>
+<li><strong>More data alone fixes nothing.</strong> A bigger set of wrong answers just teaches the wrong pattern more confidently. Count does not rescue bad labels.</li>
+</ol>
+</section>
+<section aria-labelledby="try-heading">
+<h2 id="try-heading">Try it yourself</h2>
+<div class="try-box">
+<p id="caption"></p>
+<canvas id="viz" width="800" height="520" tabindex="0" role="img" aria-label="When examples tell lies. Drag or use arrow keys to rotate. Plus and minus keys zoom."></canvas>
+<div id="sliders"></div>
+<ul id="facts"></ul>
+<button id="done-toggle" type="button" class="plain" aria-pressed="false">Mark this lesson done</button>
+<noscript><p class="hint">Turn JavaScript on to drag the 3D picture and move the slider.</p></noscript>
+</div>
+</section>
+<section aria-labelledby="words-heading">
+<h2 id="words-heading">Words to know</h2>
+<dl class="wordlist">
+<dt>bias</dt><dd>a slant in the examples that pushes guesses one wrong way</dd>
+<dt>wrong answer</dt><dd>a label that says the wrong kind, such as a cat photo labelled dog</dd>
+<dt>balanced</dt><dd>both kinds present fairly, not mostly one kind</dd>
+</dl>
+</section>
+<section aria-labelledby="myth-heading">
+<h2 id="myth-heading">Watch out</h2>
+<div class="myth"><p>More data is always better. It is not, when the answers are wrong. Lots of wrong answers teach a wrong pattern confidently.</p></div>
+</section>
+<p class="remember">Wrong answers teach a wrong pattern, however many examples you add.</p>
+<p class="episode-row"><a href="../../../videos/#ep7">Watch episode 7</a></p>
+<nav class="lesson-pager" aria-label="Lessons">
+<a href="./prediction.html">Previous lesson: It guesses the next token</a>
+<a href="./attention.html">Next lesson: Attention: looking back at the sentence</a>
+</nav>
+</main>
+<footer><p><a href="../">Learn AI home</a>. <a href="../#glossary">Glossary</a>. <a href="../../../videos/">Watch episodes</a>.</p></footer>
+<script type="module" src="./lesson.mjs"></script>
+</body>
+</html>

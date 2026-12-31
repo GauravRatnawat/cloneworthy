@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>A machine that learns from examples | Learn AI from zero | CloneWorthy</title>
+<meta name="description" content="Learn how an app learns to tell cats from dogs by looking at many labelled photos first.">
+<link rel="canonical" href="https://gauravratnawat.com/cloneworthy/tools/learn-ai/lessons/examples.html">
+<link rel="icon" href="../../../icon.png">
+<link rel="stylesheet" href="../../tools.css">
+<link rel="stylesheet" href="../learn.css">
+<link rel="stylesheet" href="./lesson.css">
+</head>
+<body>
+<div class="top">
+<header class="bar"><a href="../../../">CloneWorthy</a><nav aria-label="Site"><a href="../../../">Home</a><a href="../../">Tools</a><a href="../" aria-current="page">Learn AI</a><a href="../../../videos/">Episodes</a></nav></header>
+<div class="pitch"><p class="lesson-number">Lesson 1 of 12</p><h1>A machine that learns from examples</h1>
+<p>AI finds patterns in examples, like learning cats from photos.</p></div>
+<img class="host" src="../../hosts/dev-wait.webp" width="440" height="591" alt="">
+</div>
+<main data-lesson="examples">
+<section aria-labelledby="steps-heading">
+<h2 id="steps-heading">Step by step</h2>
+<ol class="lesson-steps">
+<li><strong>AI on your phone.</strong> A photo app can learn to sort pet pictures. Its model is the part that learns a pattern and uses it to make a guess.</li>
+<li><strong>A labelled photo.</strong> One photo plus its answer attached is one example. The answer says cat or dog.</li>
+<li><strong>Similar look sits near.</strong> Dots with a similar look sit near each other. Red dots are cats and blue dots are dogs in this picture.</li>
+<li><strong>The app learns the pattern.</strong> A pattern is a repeat shape in the data, like ear shape and colour. The app reads many answers and finds what repeats.</li>
+<li><strong>A line is a simple picture.</strong> The boundary line between the groups is a toy picture of the idea. Real apps learn many clues from each photo.</li>
+<li><strong>Test on a new photo.</strong> Keep a labelled cat photo out of training and hide its label. In the toy picture it lands on the cat side, so the model guesses cat. Repeat with more photos the model has never seen to see how often it gets them right.</li>
+<li><strong>Wrong answers mislead.</strong> One photo with a wrong answer pulls the line the wrong way. Training is when the model learns from examples. Testing is when you check its guesses on examples kept out of training. The trained system that guesses is called a model.</li>
+</ol>
+<details><summary>Reveal the held-out photo’s label</summary><p>Cat. The model got this example right.</p></details>
+</section>
+<section aria-labelledby="try-heading">
+<h2 id="try-heading">Try it yourself</h2>
+<div class="try-box">
+<p id="caption"></p>
+<canvas id="viz" width="800" height="520" tabindex="0" role="img" aria-label="A machine that learns from examples. Drag or use arrow keys to rotate. Plus and minus keys zoom."></canvas>
+<div id="sliders"></div>
+<ul id="facts"></ul>
+<button id="done-toggle" type="button" class="plain" aria-pressed="false">Mark this lesson done</button>
+<noscript><p class="hint">Turn JavaScript on to drag the 3D picture and move the slider.</p></noscript>
+</div>
+</section>
+<section aria-labelledby="words-heading">
+<h2 id="words-heading">Words to know</h2>
+<dl class="wordlist">
+<dt>pattern</dt><dd>a repeat shape in the data, like colour and ear shape in cat photos</dd>
+<dt>example</dt><dd>one photo plus its label, such as this photo is a cat</dd>
+<dt>model</dt><dd>the trained system that makes guesses from patterns</dd>
+</dl>
+</section>
+<section aria-labelledby="myth-heading">
+<h2 id="myth-heading">Watch out</h2>
+<div class="myth"><p>The app already knows what a cat is. It does not. It only knows the examples people showed it.</p></div>
+</section>
+<p class="remember">Train on one set of photos. Test on new ones.</p>
+<p class="episode-row"><a href="../../../videos/#ep1">Watch episode 1</a></p>
+<nav class="lesson-pager" aria-label="Lessons">
+<a href="../">All lessons</a>
+<a href="./embeddings.html">Next lesson: Words become numbers</a>
+</nav>
+</main>
+<footer><p><a href="../">Learn AI home</a>. <a href="../#glossary">Glossary</a>. <a href="../../../videos/">Watch episodes</a>.</p></footer>
+<script type="module" src="./lesson.mjs"></script>
+</body>
+</html>

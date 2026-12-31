@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>AI reads in chunks called tokens | Learn AI from zero | CloneWorthy</title>
+<meta name="description" content="See how text gets cut into chunks called tokens before the app reads it.">
+<link rel="canonical" href="https://gauravratnawat.com/cloneworthy/tools/learn-ai/lessons/tokens.html">
+<link rel="icon" href="../../../icon.png">
+<link rel="stylesheet" href="../../tools.css">
+<link rel="stylesheet" href="../learn.css">
+<link rel="stylesheet" href="./lesson.css">
+</head>
+<body>
+<div class="top">
+<header class="bar"><a href="../../../">CloneWorthy</a><nav aria-label="Site"><a href="../../../">Home</a><a href="../../">Tools</a><a href="../" aria-current="page">Learn AI</a><a href="../../../videos/">Episodes</a></nav></header>
+<div class="pitch"><p class="lesson-number">Lesson 5 of 12</p><h1>AI reads in chunks called tokens</h1>
+<p>AI reads text in chunks called tokens, not word by word.</p></div>
+<img class="host" src="../../hosts/ada-wait.webp" width="440" height="591" alt="">
+</div>
+<main data-lesson="tokens">
+<section aria-labelledby="steps-heading">
+<h2 id="steps-heading">Step by step</h2>
+<ol class="lesson-steps">
+<li><strong>Start with a sentence.</strong> Here is a sentence: "The cat sleeps." Now cut it into chunks: The | cat | sleeps | .</li>
+<li><strong>Each chunk is a token.</strong> The chunks are: The / cat / sleeps / . = 4 tokens. One chunk like this is called a token.</li>
+<li><strong>Not always whole words.</strong> A token can be a whole word, part of a word, or just punctuation. Tokenizing splits into Token + izing.</li>
+<li><strong>Rare words split up.</strong> A long rare word breaks into familiar chunks the app knows. No endless word list is needed.</li>
+<li><strong>Try a longer sentence.</strong> “The animal did not cross the street because it was tired.” Try the middle slider position to see one possible split into 12 tokens, including the full stop. Different models can split the same text differently. You will see this sentence again in <a href="./attention.html">Lesson 8</a>.</li>
+<li><strong>Tokens are bites.</strong> The app takes your text in bites, one token at a time. Tokens are the bites the app takes.</li>
+</ol>
+</section>
+<section aria-labelledby="try-heading">
+<h2 id="try-heading">Try it yourself</h2>
+<div class="try-box">
+<p id="caption"></p>
+<canvas id="viz" width="800" height="520" tabindex="0" role="img" aria-label="AI reads in chunks called tokens. Drag or use arrow keys to rotate. Plus and minus keys zoom."></canvas>
+<div id="sliders"></div>
+<ul id="facts"></ul>
+<div id="tokens"></div>
+<button id="done-toggle" type="button" class="plain" aria-pressed="false">Mark this lesson done</button>
+<noscript><p class="hint">Turn JavaScript on to drag the 3D picture and move the slider.</p></noscript>
+</div>
+</section>
+<section aria-labelledby="words-heading">
+<h2 id="words-heading">Words to know</h2>
+<dl class="wordlist">
+<dt>token</dt><dd>one chunk of text, word, part word, or punctuation</dd>
+<dt>chunk</dt><dd>the bite sized piece the app reads at one time</dd>
+<dt>vocabulary</dt><dd>the full list of tokens the app knows</dd>
+</dl>
+</section>
+<section aria-labelledby="myth-heading">
+<h2 id="myth-heading">Watch out</h2>
+<div class="myth"><p>One token always equals one word. A token can be a whole word, part of a word, or just punctuation.</p></div>
+</section>
+<p class="remember">Tokens are the bites the app takes out of your text.</p>
+<p class="episode-row"><a href="../../../videos/#ep5">Watch episode 5</a></p>
+<nav class="lesson-pager" aria-label="Lessons">
+<a href="./training.html">Previous lesson: Training means getting less wrong</a>
+<a href="./prediction.html">Next lesson: It guesses the next token</a>
+</nav>
+</main>
+<footer><p><a href="../">Learn AI home</a>. <a href="../#glossary">Glossary</a>. <a href="../../../videos/">Watch episodes</a>.</p></footer>
+<script type="module" src="./lesson.mjs"></script>
+</body>
+</html>

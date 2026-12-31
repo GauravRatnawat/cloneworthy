@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>About CloneWorthy: how we test repos</title>
+<meta name="description" content="How CloneWorthy tests trending GitHub repos in a sealed sandbox, rates one tested workflow from 1 to 5, and makes safety tools and AI Basics lessons.">
+<meta property="og:title" content="About CloneWorthy: how we test repos">
+<meta property="og:description" content="We run trending GitHub repos in a sealed container, record a real demo, and rate only the workflow we tested.">
+<meta property="og:image" content="https://gauravratnawat.com/cloneworthy/share.png">
+<meta property="og:url" content="https://gauravratnawat.com/cloneworthy/about.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://gauravratnawat.com/cloneworthy/about.html">
+<link rel="icon" href="icon.png">
+<style>
+@font-face{font-family:Nunito;src:url(nunito.woff2) format("woff2");font-weight:200 1000;font-display:swap}
+:root{--green:#3ddc84;--ink:#1e1b2e;--soft:#5b566e;--mist:#e4e1ee;--gut:clamp(20px,5vw,72px)}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:var(--ink);font:500 17px/1.5 Nunito,system-ui,sans-serif}
+a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+a:focus-visible{outline:3px solid currentColor;outline-offset:4px;border-radius:4px}
+h1,h2{font-weight:900;margin:0;letter-spacing:-.02em;text-wrap:balance}
+.top{background:var(--green);padding:26px var(--gut) 0;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);column-gap:4vw}
+.bar{grid-column:1/-1;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 28px;font-weight:700}
+.bar b{font-size:22px;font-weight:900;letter-spacing:-.01em}
+.bar .brand{text-decoration:none}
+.bar nav{display:flex;flex-wrap:wrap;gap:6px 22px}
+.bar [aria-current="page"]{text-decoration-thickness:3px}
+.pitch{padding:clamp(32px,5vw,64px) 0 clamp(32px,5vw,60px)}
+.pitch h1{font-size:clamp(34px,4.6vw,64px);line-height:1.02}
+.pitch p{font-size:clamp(18px,1.5vw,20px);max-width:36em;margin-top:16px}
+.top img{align-self:end;justify-self:end;width:100%;max-width:420px;height:auto;display:block;margin-bottom:-6px}
+main{padding:56px var(--gut) 8px;max-width:1240px}
+main section{border-top:3px solid var(--ink);padding-top:22px}
+main section+section{margin-top:52px}
+main h2{font-size:clamp(26px,2.8vw,38px);line-height:1.1;margin-bottom:14px}
+main p{max-width:68ch;color:var(--soft)}
+main p+p{margin-top:12px}
+main ul{list-style:none;margin:18px 0 0;padding:0;max-width:68ch}
+main li{color:var(--soft);padding:10px 0;border-top:2px solid var(--mist)}
+main li strong{color:var(--ink)}
+main li a{font-weight:800;color:var(--ink)}
+.rates li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:4px 14px}
+.rates .num{font-size:22px;font-weight:900;color:var(--ink);line-height:1.2}
+.follow{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:18px;font-weight:800;font-size:19px}
+footer{padding:48px var(--gut) 60px;color:var(--soft);font-size:15px}
+footer nav{display:flex;flex-wrap:wrap;gap:6px 22px;margin:0 0 14px;font-weight:700;color:var(--ink)}
+footer p{max-width:70ch;margin:0 0 8px}
+@media (max-width:760px){
+.top{grid-template-columns:1fr}.pitch{padding-bottom:20px}.top img{justify-self:center;max-width:320px}
+main{padding-top:44px}}
+</style>
+</head>
+<body>
+<div class="top">
+<div class="bar"><a class="brand" href="./"><b>CloneWorthy</b></a><nav aria-label="Site"><a href="videos/">Episodes</a><a href="tools/">Tools</a><a href="tools/learn-ai/">Learn AI</a><a href="about.html" aria-current="page">About</a><a href="https://www.youtube.com/@CloneWorthy">YouTube</a><a href="https://www.linkedin.com/company/cloneworthy/">LinkedIn</a><a href="https://www.instagram.com/clone.worthy/">Instagram</a></nav></div>
+<div class="pitch"><h1>About CloneWorthy: how we test repos.</h1>
+<p>We pick a trending GitHub repo, run it for real, and show what happened on screen. Then we rate the one workflow we tested.</p></div>
+<img src="cast.png" width="880" height="650" alt="Pip, Ada and Dev, the three cartoon hosts, waving">
+</div>
+<main>
+<section><h2>How we test</h2>
+<p>We pick a repo people are starring right now. Repo code runs only inside a sealed container we throw away. It never runs on our own files.</p>
+<p>We record a real demo of one useful workflow. The script comes from the test log, and the verdict comes from what that log shows. We do not write results before the test runs.</p></section>
+<section><h2>Ratings from 1 to 5</h2>
+<p>Each video ends with one rating. It covers one tested workflow, on the tested version. It is not a score for the whole project.</p>
+<ul class="rates">
+<li><span class="num">1</span><span>Main use unusable in the scope we tested.</span></li>
+<li><span class="num">2</span><span>Major obstacles got in the way.</span></li>
+<li><span class="num">3</span><span>Useful, with substantial caveats.</span></li>
+<li><span class="num">4</span><span>Works well, with clear limits.</span></li>
+<li><span class="num">5</span><span>Strong result, few caveats.</span></li>
+</ul>
+<p>A person approves the rating before publish.</p></section>
+<section><h2>Safety tools</h2>
+<p>Our <a href="tools/">free tools</a> help in the minutes before you run someone else's code:</p>
+<ul>
+<li><strong><a href="tools/repo-check/">Repo check</a>:</strong> see what a repo runs by itself before you clone it.</li>
+<li><strong><a href="tools/install-script/">Install script reader</a>:</strong> find the risky lines in a script before you pipe it into bash.</li>
+<li><strong><a href="tools/sandbox/">Sandbox builder</a>:</strong> get docker commands that keep your files out of reach.</li>
+</ul>
+<p>These tools run in your browser. What you paste stays on the page, except repo check, which asks GitHub for the public repo you typed.</p></section>
+<section><h2>AI Basics series</h2>
+<p>AI Basics is a short lesson series for people starting from zero, with moving 3D pictures. <a href="tools/learn-ai/">Learn AI from zero</a> has six lessons you can drag and explore. The <a href="videos/">episodes</a> show the same scenes animated, one at a time.</p></section>
+<section><h2>Follow CloneWorthy</h2>
+<p>New test videos and lessons land here first:</p>
+<p class="follow"><a href="https://www.youtube.com/@CloneWorthy">YouTube</a><a href="https://www.linkedin.com/company/cloneworthy/">LinkedIn</a><a href="https://www.instagram.com/clone.worthy/">Instagram</a></p></section>
+</main>
+<footer><nav aria-label="Site"><a href="videos/">Episodes</a><a href="tools/">Tools</a><a href="tools/learn-ai/">Learn AI</a><a href="about.html">About</a></nav><p>CloneWorthy is not affiliated with the projects it tests.</p></footer>
+</body>
+</html>

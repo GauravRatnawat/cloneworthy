@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Transformer: many layers stacked | Learn AI from zero | CloneWorthy</title>
+<meta name="description" content="See how many small layers stacked in a row clear the signal until the last layer guesses.">
+<link rel="canonical" href="https://gauravratnawat.com/cloneworthy/tools/learn-ai/lessons/transformer.html">
+<link rel="icon" href="../../../icon.png">
+<link rel="stylesheet" href="../../tools.css">
+<link rel="stylesheet" href="../learn.css">
+<link rel="stylesheet" href="./lesson.css">
+</head>
+<body>
+<div class="top">
+<header class="bar"><a href="../../../">CloneWorthy</a><nav aria-label="Site"><a href="../../../">Home</a><a href="../../">Tools</a><a href="../" aria-current="page">Learn AI</a><a href="../../../videos/">Episodes</a></nav></header>
+<div class="pitch"><p class="lesson-number">Lesson 9 of 12</p><h1>Transformer: many layers stacked</h1>
+<p>A transformer stacks layers that use context to update the numbers for each token.</p></div>
+<img class="host" src="../../hosts/dev-wait.webp" width="440" height="591" alt="">
+</div>
+<main data-lesson="transformer">
+<section aria-labelledby="steps-heading">
+<h2 id="steps-heading">Step by step</h2>
+<ol class="lesson-steps">
+<li><strong>Layers pass a signal on.</strong> <a href="./layers.html">Lesson 3</a> showed dots in layers passing a signal on until the last layer guessed cat or dog. A signal is the number a dot sends to the next layer.</li>
+<li><strong>Stack many layers.</strong> A transformer stacks that same layer shape again and again, one layer after another. Try it yourself: move the layers slider from few to many and watch the tower grow taller. This stack has a name: transformer.</li>
+<li><strong>Reuse the sentence.</strong> “The animal did not cross the street because it was tired.” <a href="./attention.html">Lesson 8</a> showed a link from “it” to “animal.” Each transformer layer can pull in context from earlier tokens and update the numbers it sends on.</li>
+<li><strong>Predict the next token.</strong> Stop at “it was.” The model uses the final numbers to score possible next tokens, such as “tired” and “lost.” In our example it picks “tired,” adds it to the text, then picks a full stop.</li>
+<li><strong>Chat apps use this shape.</strong> The models behind chat apps use this stacked shape. Same layers, same order, many more of them.</li>
+<li><strong>Not one big layer.</strong> The power is many small layers stacked, not one huge layer doing everything in one go.</li>
+</ol>
+</section>
+<section aria-labelledby="try-heading">
+<h2 id="try-heading">Try it yourself</h2>
+<div class="try-box">
+<p id="caption"></p>
+<canvas id="viz" width="800" height="520" tabindex="0" role="img" aria-label="Transformer: many layers stacked. Drag or use arrow keys to rotate. Plus and minus keys zoom."></canvas>
+<div id="sliders"></div>
+<ul id="facts"></ul>
+<button id="done-toggle" type="button" class="plain" aria-pressed="false">Mark this lesson done</button>
+<noscript><p class="hint">Turn JavaScript on to drag the 3D picture and move the slider.</p></noscript>
+</div>
+</section>
+<section aria-labelledby="words-heading">
+<h2 id="words-heading">Words to know</h2>
+<dl class="wordlist">
+<dt>transformer</dt><dd>many layers stacked, where each layer passes a clearer signal to the next</dd>
+<dt>stack</dt><dd>one layer after another, like a tower of layers</dd>
+<dt>signal</dt><dd>the number a node sends to the next layer</dd>
+</dl>
+</section>
+<section aria-labelledby="myth-heading">
+<h2 id="myth-heading">Watch out</h2>
+<div class="myth"><p>One huge layer does all the work. It does not. Many small layers stacked, each improving the signal a little, do the work.</p></div>
+</section>
+<p class="remember">Many small layers stacked beat one huge layer.</p>
+<p class="episode-row"><a href="../../../videos/#ep9">Watch episode 9</a></p>
+<nav class="lesson-pager" aria-label="Lessons">
+<a href="./attention.html">Previous lesson: Attention: looking back at the sentence</a>
+<a href="./hallucination.html">Next lesson: Hallucination: when guessing sounds sure</a>
+</nav>
+</main>
+<footer><p><a href="../">Learn AI home</a>. <a href="../#glossary">Glossary</a>. <a href="../../../videos/">Watch episodes</a>.</p></footer>
+<script type="module" src="./lesson.mjs"></script>
+</body>
+</html>

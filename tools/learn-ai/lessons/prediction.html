@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>It guesses the next token | Learn AI from zero | CloneWorthy</title>
+<meta name="description" content="See how an app scores every possible next chunk and picks one guess at a time.">
+<link rel="canonical" href="https://gauravratnawat.com/cloneworthy/tools/learn-ai/lessons/prediction.html">
+<link rel="icon" href="../../../icon.png">
+<link rel="stylesheet" href="../../tools.css">
+<link rel="stylesheet" href="../learn.css">
+<link rel="stylesheet" href="./lesson.css">
+</head>
+<body>
+<div class="top">
+<header class="bar"><a href="../../../">CloneWorthy</a><nav aria-label="Site"><a href="../../../">Home</a><a href="../../">Tools</a><a href="../" aria-current="page">Learn AI</a><a href="../../../videos/">Episodes</a></nav></header>
+<div class="pitch"><p class="lesson-number">Lesson 6 of 12</p><h1>It guesses the next token</h1>
+<p>It guesses the next token, then guesses again from the new text.</p></div>
+<img class="host" src="../../hosts/pip-wait.webp" width="440" height="591" alt="">
+</div>
+<main data-lesson="prediction">
+<section aria-labelledby="steps-heading">
+<h2 id="steps-heading">Step by step</h2>
+<ol class="lesson-steps">
+<li><strong>Start with a prompt.</strong> The app gets this start: "The pet that purrs is". It must guess what comes next.</li>
+<li><strong>Score every choice.</strong> The app scores every known chunk that could come next. Cat gets the biggest chance, then "the", "a", and "dog" follow behind.</li>
+<li><strong>Pick by the scores.</strong> The app picks a chunk by those scores. The same prompt can get a different answer on a different try.</li>
+<li><strong>The knob changes the pick.</strong> Low backs the favourite hard. High flattens the chances, so odd guesses appear. This knob is called temperature.</li>
+<li><strong>Guess, then guess again.</strong> Each picked chunk becomes part of the text. The app guesses the next chunk from the new text. Every answer is a chain of token guesses.</li>
+</ol>
+</section>
+<section aria-labelledby="try-heading">
+<h2 id="try-heading">Try it yourself</h2>
+<div class="try-box">
+<p id="caption"></p>
+<canvas id="viz" width="800" height="520" tabindex="0" role="img" aria-label="It guesses the next token. Drag or use arrow keys to rotate. Plus and minus keys zoom."></canvas>
+<div id="sliders"></div>
+<ul id="facts"></ul>
+<div id="probs"></div>
+<button id="done-toggle" type="button" class="plain" aria-pressed="false">Mark this lesson done</button>
+<noscript><p class="hint">Turn JavaScript on to drag the 3D picture and move the slider.</p></noscript>
+</div>
+</section>
+<section aria-labelledby="words-heading">
+<h2 id="words-heading">Words to know</h2>
+<dl class="wordlist">
+<dt>probability</dt><dd>how likely a choice is, from 0 to 100 percent</dd>
+<dt>temperature</dt><dd>a knob that flattens or sharpens those chances</dd>
+<dt>next token</dt><dd>the chunk the app guesses after the text so far</dd>
+</dl>
+</section>
+<section aria-labelledby="myth-heading">
+<h2 id="myth-heading">Watch out</h2>
+<div class="myth"><p>The app looks up the one right next word. It scores every choice it knows and picks by those scores, so the same prompt can get different answers.</p></div>
+</section>
+<p class="remember">Every answer is a chain of token guesses.</p>
+<p class="episode-row"><a href="../../../videos/#ep6">Watch episode 6</a></p>
+<nav class="lesson-pager" aria-label="Lessons">
+<a href="./tokens.html">Previous lesson: AI reads in chunks called tokens</a>
+<a href="./bias.html">Next lesson: When examples tell lies</a>
+</nav>
+</main>
+<footer><p><a href="../">Learn AI home</a>. <a href="../#glossary">Glossary</a>. <a href="../../../videos/">Watch episodes</a>.</p></footer>
+<script type="module" src="./lesson.mjs"></script>
+</body>
+</html>

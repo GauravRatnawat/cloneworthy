@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Attention: looking back at the sentence | Learn AI from zero | CloneWorthy</title>
+<meta name="description" content="See how each token looks back at earlier tokens and weighs which ones matter most.">
+<link rel="canonical" href="https://gauravratnawat.com/cloneworthy/tools/learn-ai/lessons/attention.html">
+<link rel="icon" href="../../../icon.png">
+<link rel="stylesheet" href="../../tools.css">
+<link rel="stylesheet" href="../learn.css">
+<link rel="stylesheet" href="./lesson.css">
+</head>
+<body>
+<div class="top">
+<header class="bar"><a href="../../../">CloneWorthy</a><nav aria-label="Site"><a href="../../../">Home</a><a href="../../">Tools</a><a href="../" aria-current="page">Learn AI</a><a href="../../../videos/">Episodes</a></nav></header>
+<div class="pitch"><p class="lesson-number">Lesson 8 of 12</p><h1>Attention: looking back at the sentence</h1>
+<p>Each token looks back and weighs which earlier words matter.</p></div>
+<img class="host" src="../../hosts/ada-wait.webp" width="440" height="591" alt="">
+</div>
+<main data-lesson="attention">
+<section aria-labelledby="steps-heading">
+<h2 id="steps-heading">Step by step</h2>
+<ol class="lesson-steps">
+<li><strong>Tokens sit in a line.</strong> <a href="./tokens.html">Lesson 5</a> cut text into tokens, the bite sized chunks the app reads. Here the tokens sit in reading order, left to right.</li>
+<li><strong>Later words look back.</strong> Each token checks the tokens before it. The link back can be strong or weak.</li>
+<li><strong>It points back to the animal.</strong> Read the same sentence you split into tokens in <a href="./tokens.html">Lesson 5</a>: "The animal did not cross the street because it was tired." Readers take “it” to mean the animal. The gold link shows how attention can bring that earlier token into the calculation.</li>
+<li><strong>Links have strength.</strong> The link from it to animal is strong, and the link from it to street is weak. The app weighs which earlier words matter most.</li>
+<li><strong>Every token looks back.</strong> Not only the last token looks back. Tired links to it, and was links to it too. Try it yourself: move the top links slider and watch more back links appear.</li>
+<li><strong>Attention is links, not focus.</strong> This looking back has a name: attention. It is not human concentration. It is links between tokens with strengths the app weighs.</li>
+</ol>
+</section>
+<section aria-labelledby="try-heading">
+<h2 id="try-heading">Try it yourself</h2>
+<div class="try-box">
+<p id="caption"></p>
+<canvas id="viz" width="800" height="520" tabindex="0" role="img" aria-label="Attention: looking back at the sentence. Drag or use arrow keys to rotate. Plus and minus keys zoom."></canvas>
+<div id="sliders"></div>
+<ul id="facts"></ul>
+<button id="done-toggle" type="button" class="plain" aria-pressed="false">Mark this lesson done</button>
+<noscript><p class="hint">Turn JavaScript on to drag the 3D picture and move the slider.</p></noscript>
+</div>
+</section>
+<section aria-labelledby="words-heading">
+<h2 id="words-heading">Words to know</h2>
+<dl class="wordlist">
+<dt>attention</dt><dd>the name for how each token weighs earlier tokens it looks back at</dd>
+<dt>link</dt><dd>a scored line from one token back to an earlier token. Strong means it matters more</dd>
+<dt>earlier token</dt><dd>a token that came before the one looking back at it</dd>
+</dl>
+</section>
+<section aria-labelledby="myth-heading">
+<h2 id="myth-heading">Watch out</h2>
+<div class="myth"><p>Attention here means the app concentrates like a person. It does not. Attention here means tokens weigh links back to earlier tokens.</p></div>
+</section>
+<p class="remember">Attention means each token weighs which earlier words matter.</p>
+<p class="episode-row"><a href="../../../videos/#ep8">Watch episode 8</a></p>
+<nav class="lesson-pager" aria-label="Lessons">
+<a href="./bias.html">Previous lesson: When examples tell lies</a>
+<a href="./transformer.html">Next lesson: Transformer: many layers stacked</a>
+</nav>
+</main>
+<footer><p><a href="../">Learn AI home</a>. <a href="../#glossary">Glossary</a>. <a href="../../../videos/">Watch episodes</a>.</p></footer>
+<script type="module" src="./lesson.mjs"></script>
+</body>
+</html>

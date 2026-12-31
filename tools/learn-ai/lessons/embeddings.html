@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Words become numbers | Learn AI from zero | CloneWorthy</title>
+<meta name="description" content="See how words become numbers and similar words sit close together on a map you can drag.">
+<link rel="canonical" href="https://gauravratnawat.com/cloneworthy/tools/learn-ai/lessons/embeddings.html">
+<link rel="icon" href="../../../icon.png">
+<link rel="stylesheet" href="../../tools.css">
+<link rel="stylesheet" href="../learn.css">
+<link rel="stylesheet" href="./lesson.css">
+</head>
+<body>
+<div class="top">
+<header class="bar"><a href="../../../">CloneWorthy</a><nav aria-label="Site"><a href="../../../">Home</a><a href="../../">Tools</a><a href="../" aria-current="page">Learn AI</a><a href="../../../videos/">Episodes</a></nav></header>
+<div class="pitch"><p class="lesson-number">Lesson 2 of 12</p><h1>Words become numbers</h1>
+<p>Words become numbers, and words with close meanings get close numbers.</p></div>
+<img class="host" src="../../hosts/ada-wait.webp" width="440" height="591" alt="">
+</div>
+<main data-lesson="embeddings">
+<section aria-labelledby="steps-heading">
+<h2 id="steps-heading">Step by step</h2>
+<ol class="lesson-steps">
+<li><strong>A word becomes numbers.</strong> Each word turns into a list of numbers. A computer cannot read the word the way you do.</li>
+<li><strong>Numbers place the word on a map.</strong> Each list of numbers is one point. The app compares how close points sit.</li>
+<li><strong>Similar use sits close.</strong> King sits near queen. Man sits near woman.</li>
+<li><strong>Food words too.</strong> Apple sits near banana. Similar sentences about food give similar numbers.</li>
+<li><strong>Close is not same meaning.</strong> Man and woman are opposites. They sit near because writers use them in similar sentences.</li>
+<li><strong>Names for the map.</strong> One point is one embedding. All the points together are word space. Chat apps also use the surrounding words, so the same word can move by sentence.</li>
+</ol>
+</section>
+<section aria-labelledby="try-heading">
+<h2 id="try-heading">Try it yourself</h2>
+<div class="try-box">
+<p id="caption"></p>
+<canvas id="viz" width="800" height="520" tabindex="0" role="img" aria-label="Words become numbers. Drag or use arrow keys to rotate. Plus and minus keys zoom."></canvas>
+<div id="sliders"></div>
+<ul id="facts"></ul>
+<button id="done-toggle" type="button" class="plain" aria-pressed="false">Mark this lesson done</button>
+<noscript><p class="hint">Turn JavaScript on to drag the 3D picture and move the slider.</p></noscript>
+</div>
+</section>
+<section aria-labelledby="words-heading">
+<h2 id="words-heading">Words to know</h2>
+<dl class="wordlist">
+<dt>embedding</dt><dd>the set of numbers that stands for one word</dd>
+<dt>space</dt><dd>the map where every word sits at its numbers</dd>
+<dt>similar</dt><dd>used in similar ways in text, so placed close together</dd>
+</dl>
+</section>
+<section aria-labelledby="myth-heading">
+<h2 id="myth-heading">Watch out</h2>
+<div class="myth"><p>The numbers capture every meaning of a word. They do not. They capture how the word was used in the training text.</p></div>
+</section>
+<p class="remember">Similar words sit near each other in number space.</p>
+<p class="episode-row"><a href="../../../videos/#ep2">Watch episode 2</a></p>
+<nav class="lesson-pager" aria-label="Lessons">
+<a href="./examples.html">Previous lesson: A machine that learns from examples</a>
+<a href="./layers.html">Next lesson: A brain made of layers</a>
+</nav>
+</main>
+<footer><p><a href="../">Learn AI home</a>. <a href="../#glossary">Glossary</a>. <a href="../../../videos/">Watch episodes</a>.</p></footer>
+<script type="module" src="./lesson.mjs"></script>
+</body>
+</html>

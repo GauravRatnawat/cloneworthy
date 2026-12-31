@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Agents: AI that uses tools step by step | Learn AI from zero | CloneWorthy</title>
+<meta name="description" content="See how an agent plans one step, uses a tool, checks the result, and plans again.">
+<link rel="canonical" href="https://gauravratnawat.com/cloneworthy/tools/learn-ai/lessons/agents.html">
+<link rel="icon" href="../../../icon.png">
+<link rel="stylesheet" href="../../tools.css">
+<link rel="stylesheet" href="../learn.css">
+<link rel="stylesheet" href="./lesson.css">
+</head>
+<body>
+<div class="top">
+<header class="bar"><a href="../../../">CloneWorthy</a><nav aria-label="Site"><a href="../../../">Home</a><a href="../../">Tools</a><a href="../" aria-current="page">Learn AI</a><a href="../../../videos/">Episodes</a></nav></header>
+<div class="pitch"><p class="lesson-number">Lesson 12 of 12</p><h1>Agents: AI that uses tools step by step</h1>
+<p>An agent plans one step, uses a tool, checks the result, and plans again.</p></div>
+<img class="host" src="../../hosts/dev-wait.webp" width="440" height="591" alt="">
+</div>
+<main data-lesson="agents">
+<section aria-labelledby="steps-heading">
+<h2 id="steps-heading">Step by step</h2>
+<ol class="lesson-steps">
+<li><strong>Think first.</strong> An agent plans one small step before it acts. It decides what to do next, in plain order.</li>
+<li><strong>Use a tool.</strong> A tool is an app action the agent can run, such as searching the web, reading a file, or running a command. The agent picks one tool for this step.</li>
+<li><strong>See the result.</strong> The tool runs and returns a result. The agent reads what came back before it moves on.</li>
+<li><strong>Think again.</strong> The agent plans again from the result it just saw. Try it yourself: move the loop rounds slider up and watch the plan adjust each round.</li>
+<li><strong>Finish with an answer.</strong> Rounds end when the result is good enough. Then the agent gives its final answer.</li>
+<li><strong>It does not know everything ahead.</strong> An agent acts, checks, and adjusts as it goes. It does not know every result before it starts.</li>
+</ol>
+</section>
+<section aria-labelledby="try-heading">
+<h2 id="try-heading">Try it yourself</h2>
+<div class="try-box">
+<p id="caption"></p>
+<canvas id="viz" width="800" height="520" tabindex="0" role="img" aria-label="Agents: AI that uses tools step by step. Drag or use arrow keys to rotate. Plus and minus keys zoom."></canvas>
+<div id="sliders"></div>
+<ul id="facts"></ul>
+<button id="done-toggle" type="button" class="plain" aria-pressed="false">Mark this lesson done</button>
+<noscript><p class="hint">Turn JavaScript on to drag the 3D picture and move the slider.</p></noscript>
+</div>
+</section>
+<section aria-labelledby="words-heading">
+<h2 id="words-heading">Words to know</h2>
+<dl class="wordlist">
+<dt>agent</dt><dd>an AI that plans steps, uses tools, and checks results as it goes</dd>
+<dt>tool</dt><dd>an app action the agent can run, such as search, read a file, or run a command</dd>
+<dt>loop</dt><dd>rounds of think, act, and check again until the answer is ready</dd>
+</dl>
+</section>
+<section aria-labelledby="myth-heading">
+<h2 id="myth-heading">Watch out</h2>
+<div class="myth"><p>An agent knows everything ahead of time. It does not. It acts, checks the result, and adjusts.</p></div>
+</section>
+<p class="remember">An agent thinks, uses a tool, looks, and thinks again.</p>
+<p class="episode-row"><a href="../../../videos/#ep12">Watch episode 12</a></p>
+<nav class="lesson-pager" aria-label="Lessons">
+<a href="./rag.html">Previous lesson: Documents first: chat with your own files</a>
+<a href="../">Back to all lessons</a>
+</nav>
+</main>
+<footer><p><a href="../">Learn AI home</a>. <a href="../#glossary">Glossary</a>. <a href="../../../videos/">Watch episodes</a>.</p></footer>
+<script type="module" src="./lesson.mjs"></script>
+</body>
+</html>

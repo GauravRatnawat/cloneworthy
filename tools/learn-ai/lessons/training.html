@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Training means getting less wrong | Learn AI from zero | CloneWorthy</title>
+<meta name="description" content="See how a ball rolls downhill as training makes smaller mistakes step by step.">
+<link rel="canonical" href="https://gauravratnawat.com/cloneworthy/tools/learn-ai/lessons/training.html">
+<link rel="icon" href="../../../icon.png">
+<link rel="stylesheet" href="../../tools.css">
+<link rel="stylesheet" href="../learn.css">
+<link rel="stylesheet" href="./lesson.css">
+</head>
+<body>
+<div class="top">
+<header class="bar"><a href="../../../">CloneWorthy</a><nav aria-label="Site"><a href="../../../">Home</a><a href="../../">Tools</a><a href="../" aria-current="page">Learn AI</a><a href="../../../videos/">Episodes</a></nav></header>
+<div class="pitch"><p class="lesson-number">Lesson 4 of 12</p><h1>Training means getting less wrong</h1>
+<p>Training rolls a ball downhill to waste less of its mistakes.</p></div>
+<img class="host" src="../../hosts/dev-wait.webp" width="440" height="591" alt="">
+</div>
+<main data-lesson="training">
+<section aria-labelledby="steps-heading">
+<h2 id="steps-heading">Step by step</h2>
+<ol class="lesson-steps">
+<li><strong>Every guess gets a score.</strong> A far wrong guess gets a high mistake score. A close guess gets a low score.</li>
+<li><strong>Settings roll in a bowl.</strong> Each group of settings gets a score. The middle is best and the edges are worst. The ball is the settings, not one guess.</li>
+<li><strong>Training moves downhill.</strong> Each move tries settings with a smaller mistake score. The ball rolls toward the middle. This downhill move is called training.</li>
+<li><strong>Small steps crawl.</strong> Big steps move farther in one try. Small steps crawl downhill. Step size has a name: learning rate. In this bowl, the steps shrink as the ball nears the bottom.</li>
+<li><strong>Too big jumps past.</strong> In real apps big steps can jump past the best point. The score goes up again, so step size needs care.</li>
+<li><strong>Settle low, then guess new.</strong> Careful nudges repeat on many examples until the ball settles low, where mistakes are smallest. The score rarely reaches zero. Then the app guesses on new examples it has never practised on.</li>
+</ol>
+</section>
+<section aria-labelledby="try-heading">
+<h2 id="try-heading">Try it yourself</h2>
+<div class="try-box">
+<p id="caption"></p>
+<canvas id="viz" width="800" height="520" tabindex="0" role="img" aria-label="Training means getting less wrong. Drag or use arrow keys to rotate. Plus and minus keys zoom."></canvas>
+<div id="sliders"></div>
+<ul id="facts"></ul>
+<button id="done-toggle" type="button" class="plain" aria-pressed="false">Mark this lesson done</button>
+<noscript><p class="hint">Turn JavaScript on to drag the 3D picture and move the slider.</p></noscript>
+</div>
+</section>
+<section aria-labelledby="words-heading">
+<h2 id="words-heading">Words to know</h2>
+<dl class="wordlist">
+<dt>training</dt><dd>rounds of practice where the app fixes its guesses</dd>
+<dt>learning rate</dt><dd>how big each downhill step is</dd>
+<dt>loss</dt><dd>a score for how wrong a guess is. Lower is better</dd>
+</dl>
+</section>
+<section aria-labelledby="myth-heading">
+<h2 id="myth-heading">Watch out</h2>
+<div class="myth"><p>Training runs once and then the app is perfect. Training runs in many rounds, and the score rarely reaches zero.</p></div>
+</section>
+<p class="remember">Training means getting less wrong, step by step.</p>
+<p class="episode-row"><a href="../../../videos/#ep3">Watch episode 3</a></p>
+<nav class="lesson-pager" aria-label="Lessons">
+<a href="./layers.html">Previous lesson: A brain made of layers</a>
+<a href="./tokens.html">Next lesson: AI reads in chunks called tokens</a>
+</nav>
+</main>
+<footer><p><a href="../">Learn AI home</a>. <a href="../#glossary">Glossary</a>. <a href="../../../videos/">Watch episodes</a>.</p></footer>
+<script type="module" src="./lesson.mjs"></script>
+</body>
+</html>
